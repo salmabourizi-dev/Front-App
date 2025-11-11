@@ -1,0 +1,258 @@
+/* ============================
+   🌸 NAVBAR MODERNE & PINK STYLE
+   ============================ */
+
+/* Navbar principale avec gradient rose pastel */
+.navbar-modern {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%) !important;
+  box-shadow: 0 4px 20px rgba(255, 182, 193, 0.3);
+  padding: 1rem 0;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+/* Effet au scroll */
+.navbar-modern.scrolled {
+  box-shadow: 0 6px 25px rgba(255, 182, 193, 0.4);
+  padding: 0.8rem 0;
+}
+
+/* Brand / Logo */
+.navbar-brand-custom {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.3s ease;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.navbar-brand-custom:hover {
+  transform: scale(1.07);
+}
+
+.navbar-brand-custom::before {
+  content: "💖";
+  font-size: 1.8rem;
+}
+
+/* Liens de navigation */
+.nav-link-custom {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem !important;
+  margin: 0 0.3rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Effet doux au hover */
+.nav-link-custom::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: left 0.3s ease;
+  z-index: 0;
+}
+
+.nav-link-custom:hover::before {
+  left: 0;
+}
+
+.nav-link-custom:hover {
+  color: white !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 192, 203, 0.3);
+}
+
+/* Lien actif */
+.nav-link-custom.active {
+  background: rgba(255, 255, 255, 0.3) !important;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(255, 192, 203, 0.4);
+}
+
+/* Icônes */
+.nav-link-custom.products::before {
+  content: "💎 ";
+  margin-right: 5px;
+}
+
+.nav-link-custom.customers::before {
+  content: "👩‍💼 ";
+  margin-right: 5px;
+}
+
+/* Dropdown Toggle */
+.dropdown-toggle-custom {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 0.6rem 1.2rem !important;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-toggle-custom:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white !important;
+}
+
+.dropdown-toggle-custom::after {
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.dropdown-toggle-custom:hover::after {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.dropdown-menu-custom {
+  background: white;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.25);
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  animation: dropdownSlideIn 0.3s ease;
+}
+
+@keyframes dropdownSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dropdown Items */
+.dropdown-item-custom {
+  padding: 0.7rem 1.2rem;
+  border-radius: 10px;
+  color: #e75480;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dropdown-item-custom::before {
+  content: "▸";
+  color: #e75480;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.dropdown-item-custom:hover {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  color: white;
+  transform: translateX(5px);
+}
+
+.dropdown-item-custom:hover::before {
+  transform: translateX(5px);
+  color: white;
+}
+
+/* Container */
+.navbar .container-fluid {
+  padding: 0 2rem;
+}
+
+/* Toggler mobile */
+.navbar-toggler-custom {
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  padding: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler-custom:hover {
+  border-color: white;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-toggler-icon-custom {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-modern {
+    padding: 0.8rem 0;
+  }
+
+  .navbar .container-fluid {
+    padding: 0 1rem;
+  }
+
+  .navbar-collapse {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 1rem;
+    margin-top: 1rem;
+  }
+
+  .nav-link-custom {
+    margin: 0.3rem 0;
+    text-align: center;
+  }
+}
+
+/* Animation router outlet */
+.router-outlet-container {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Effet glassmorphism */
+.navbar-glass {
+  background: rgba(255, 182, 193, 0.75) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Badge de notification */
+.nav-badge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(255, 105, 180, 0.4);
+}
+
+/* Divider dropdown */
+.dropdown-divider-custom {
+  border-top: 1px solid rgba(255, 192, 203, 0.4);
+  margin: 0.5rem 0;
+}
+
+/* Disabled */
+.nav-link-custom.disabled {
+  color: rgba(255, 255, 255, 0.4) !important;
+  pointer-events: none;
+  opacity: 0.5;
+}

@@ -1,0 +1,93 @@
+/* 🌸 Header with a soft pink gradient */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%) !important;
+  color: #fff;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* ✨ Smooth hover animation for rows */
+.customer-row {
+  transition: all 0.35s ease;
+  backdrop-filter: blur(6px);
+}
+
+.customer-row:hover {
+  background-color: rgba(255, 182, 193, 0.15);
+  transform: scale(1.01);
+  box-shadow: 0 6px 18px rgba(255, 182, 193, 0.3);
+  cursor: pointer;
+}
+
+/* 💕 Circular avatar with pink gradient */
+.avatar-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ff9a9e, #fad0c4);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(255, 182, 193, 0.5);
+  border: 2px solid rgba(255,255,255,0.6);
+}
+
+/* 💎 Card with glass effect */
+.card {
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(255, 182, 193, 0.2);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(255, 182, 193, 0.35);
+}
+
+/* 🖋️ Card header */
+.card-header {
+  border-bottom: none;
+  background: transparent;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #e75480;
+}
+
+/* 💗 Button with gradient */
+.btn-success {
+  background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+  border: none;
+  border-radius: 25px;
+  padding: 0.5rem 1.2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.btn-success:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(255, 105, 180, 0.4);
+}
+
+/* 🌷 Badge with soft pink */
+.badge {
+  border-radius: 25px;
+  padding: 0.45rem 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  color: white;
+}
+
+/* 💫 Icons with pink tone */
+.table-light th i {
+  font-size: 1.1rem;
+  color: #e75480;
+}
